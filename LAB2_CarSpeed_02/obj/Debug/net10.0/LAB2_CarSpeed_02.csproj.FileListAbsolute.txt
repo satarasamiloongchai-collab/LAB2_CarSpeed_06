@@ -1,0 +1,15 @@
+D:\Leen_\LAB2_CarSpeed_02\LAB2_CarSpeed_02\bin\Debug\net10.0\LAB2_CarSpeed_02.exe
+D:\Leen_\LAB2_CarSpeed_02\LAB2_CarSpeed_02\bin\Debug\net10.0\LAB2_CarSpeed_02.deps.json
+D:\Leen_\LAB2_CarSpeed_02\LAB2_CarSpeed_02\bin\Debug\net10.0\LAB2_CarSpeed_02.runtimeconfig.json
+D:\Leen_\LAB2_CarSpeed_02\LAB2_CarSpeed_02\bin\Debug\net10.0\LAB2_CarSpeed_02.dll
+D:\Leen_\LAB2_CarSpeed_02\LAB2_CarSpeed_02\bin\Debug\net10.0\LAB2_CarSpeed_02.pdb
+D:\Leen_\LAB2_CarSpeed_02\LAB2_CarSpeed_02\obj\Debug\net10.0\LAB2_CarSpeed_02.GeneratedMSBuildEditorConfig.editorconfig
+D:\Leen_\LAB2_CarSpeed_02\LAB2_CarSpeed_02\obj\Debug\net10.0\LAB2_CarSpeed_02.AssemblyInfoInputs.cache
+D:\Leen_\LAB2_CarSpeed_02\LAB2_CarSpeed_02\obj\Debug\net10.0\LAB2_CarSpeed_02.AssemblyInfo.cs
+D:\Leen_\LAB2_CarSpeed_02\LAB2_CarSpeed_02\obj\Debug\net10.0\LAB2_CarSpeed_02.csproj.CoreCompileInputs.cache
+D:\Leen_\LAB2_CarSpeed_02\LAB2_CarSpeed_02\obj\Debug\net10.0\LAB2_CarSpeed_02.sourcelink.json
+D:\Leen_\LAB2_CarSpeed_02\LAB2_CarSpeed_02\obj\Debug\net10.0\LAB2_CarSpeed_02.dll
+D:\Leen_\LAB2_CarSpeed_02\LAB2_CarSpeed_02\obj\Debug\net10.0\refint\LAB2_CarSpeed_02.dll
+D:\Leen_\LAB2_CarSpeed_02\LAB2_CarSpeed_02\obj\Debug\net10.0\LAB2_CarSpeed_02.pdb
+D:\Leen_\LAB2_CarSpeed_02\LAB2_CarSpeed_02\obj\Debug\net10.0\LAB2_CarSpeed_02.genruntimeconfig.cache
+D:\Leen_\LAB2_CarSpeed_02\LAB2_CarSpeed_02\obj\Debug\net10.0\ref\LAB2_CarSpeed_02.dll
